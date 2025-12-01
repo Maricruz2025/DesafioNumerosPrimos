@@ -10,14 +10,14 @@ def es_primo(n):
 primos = [num for num in range(1, 251) if es_primo(num)]
 
 # Mostrar en pantalla como tabla (15 columnas)
-print("Números primos entre 1 y 250 (tabla de 15 columnas):")
+print("Números primos entre 1 y 250 :")
 for i in range(0, len(primos), 15):
     fila = primos[i:i+15]
     print("".join(f"{n:<5}" for n in fila))  # cada número ocupa 5 espacios
 
 # Guardar en archivo results.txt
 with open("results.txt", "w") as f:
-    f.write("Números primos entre 1 y 250 (tabla de 15 columnas):\n")
+    f.write("Números primos entre 1 y 250:\n")
     for i in range(0, len(primos), 15):
         fila = primos[i:i+15]
         f.write("".join(f"{n:<5}" for n in fila) + "\n")
